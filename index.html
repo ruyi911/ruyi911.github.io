@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<meta charset="utf-8">
+		<title>FB像素激活工具</title>
+		<script src="https://code.jquery.com/jquery-3.1.1.min.js"></script>
+	</head>
+
+	<style>
+		html,
+		body {
+			width: 100%;
+			height: 100%;
+			padding: 0;
+			margin: 0;
+		}
+
+		.xxx {
+			width: 100%;
+			height: 100%;
+			display: flex;
+			box-sizing: border-box;
+			justify-content: center;
+			padding-top: 100px;
+		}
+
+		.box {
+			width: 40%;
+			height: 330px;
+			background-color: yellow;
+			border-radius: 30px;
+			padding: 20px;
+
+		}
+
+		#myForm {
+			display: flex;
+			flex-wrap: wrap;
+		}
+
+		.bat {
+			color: #fff;
+			background-color: #409eff;
+			border-color: #409eff;
+			border: 0;
+			width: 100px;
+			height: 35px;
+			text-align: center;
+			box-sizing: border-box;
+			outline: none;
+			margin: 0;
+			transition: .1s;
+			font-weight: 500;
+			cursor: pointer;
+			border-radius: 20px;
+		}
+
+		#hidetext {
+			color: red;
+			font-size: 14px;
+		}
+
+		input:focus {
+			outline: none;
+		}
+
+		label {
+			font-size: 15px;
+			color: green;
+			cursor: pointer;
+		}
+
+		a {
+			color: #409eff;
+		}
+
+		.evenItem {
+			display: flex;
+			align-items: center;
+			margin-right: 10px;
+			cursor: pointer;
+			margin-bottom: 10px;
+		}
+	</style>
+
+	<body>
+
+
+		<div class="xxx" style="display:flex;">
+			<div style="display: flex;
+				flex-direction: column;
+				align-items: center;
+				height: 470px;    height: 470px;
+				/* border-radius: 36px; */
+				padding: 10px;
+				font-weight: bold;
+				color: red;">
+			</div>
+			<div class="box">
+				<div
+					style="width: 100%; display: flex;justify-content: center ;color: red; margin-bottom: 20px;    font-weight: bold;font-size: 20px; ">
+					FB像素事件免费激活工具
+				</div>
+
+				<div style="display: flex;justify-content: space-between;">
+					<div style="margin-bottom: 10px;">
+						<span style="color: red; font-size: 14px;">请输入要激活的像素id:</span>
+						<input style="padding: 10px;
+          border-radius: 10px;
+          border: 0;
+          width: 250px;" id="pixID" type="text" placeholder="请输入要激活的像素ID">
+
+					</div>
+				</div>
+
+
+				<span style="color: red; font-size: 14px;">请选择您当前产品的首充事件:</span>
+				<form id="myForm" style="margin-top: 10px;display: flex; ">
+					<div class="evenItem">
+						<input type="radio" name="option" value="firstDeposit" id="option1">
+						<label for="option1">firstDeposit</label>
+					</div>
+
+
+					<div class="evenItem">
+						<input type="radio" name="option" value="firstrecharge" id="option2">
+						<label for="option2">firstrecharge</label>
+					</div>
+
+					<div class="evenItem">
+						<input type="radio" name="option" value="firstDepositArrival" id="option3">
+						<label for="option3">firstDepositArrival</label>
+					</div>
+					<div class="evenItem">
+						<input type="radio" name="option" value="Purchase" id="option4">
+						<label for="option4">Purchase</label>
+					</div>
+					<div class="evenItem">
+						<input type="radio" name="option" value="FirstRecharge" id="option5">
+						<label for="option5">FirstRecharge</label>
+					</div>
+
+					<div class="evenItem">
+						<input type="radio" name="option" value="firstPurchase" id="option6">
+						<label for="option6">firstPurchase</label>
+					</div>
+
+
+					<div class="evenItem">
+						<input type="radio" name="option" value="Purchase_success" id="option7">
+						<label for="option7">Purchase_success</label>
+					</div>
+
+					<div class="evenItem">
+						<input type="radio" name="option" value="firstdeposit" id="option8">
+						<label for="option8">firstdeposit</label>
+					</div>
+
+					<div class="evenItem">
+						<input type="radio" name="option" value="First_Purchase" id="option9">
+						<label for="option9">First_Purchase</label>
+					</div>
+					<div class="evenItem">
+						<input type="radio" name="option" value="Subscribe" id="option10">
+						<label for="option10">Subscribe</label>
+					</div>
+
+
+				</form>
+				<div style="margin-top: 20px;">
+					<span style="color: red; font-size: 14px;">(国内：请在连接VPN的网络条件下) 确保FB像素输入正确，产品的首充事件选择正确，在点击激活！</span>
+				</div>
+				<div style="display: flex;  margin: 10px 0; width: 100%;">
+					<button class="bat" onclick="jhFn()">激活</button>
+				</div>
+				<span id="hidetext"></span>
+				<div style="margin-top:15px"></div>
+				<div style="margin-top:15px"></div>
+			</div>
+		</div>
+
+	</body>
+	<script src="./index.js"></script>
+
+</html>
